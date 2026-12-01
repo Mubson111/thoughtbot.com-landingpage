@@ -73,6 +73,11 @@ footer li {
   list-style-type: none;
 }
 
+header{
+  position: sticky;
+  top:0px;
+  background-color: #201313;
+}
 nav {
   display: flex;
   justify-content: space-between;
